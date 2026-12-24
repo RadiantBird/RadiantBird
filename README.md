@@ -66,7 +66,7 @@ C++++ってことですね。
 書く手間と混乱を軽減し、ミートプロキシを減らしたCraft Programming 2をはじめ、
 それでも大規模な開発では負担が大きい可能性があるため、  
 「レビューと可読性を高めつつ、良いソフトウェアを開発するにはどうすればいいか？」  
-を考えた結果、Education Makes Real Intelligence, EMTRIを考えつきました。
+を考えた結果、Education Makes The Real Intelligence, EMTRIを考えつきました。
 
 私がAIを使って思ったことは:
 - アセンブリ的なコード(処理に名前がない) 
@@ -74,12 +74,13 @@ C++++ってことですね。
 - コードの書き方に癖がありすぎ(自分の流派とは異なる)
 - 抽象化の不足/過剰抽象化
 - オーバーエンジニアリング
+
 がありましたが、これらを教育によって解決するために、禁止事項に理由も書き、  
 スキル、AGENTS.md等の最初に読み込まれる規則ファイル、作業を自動化するためのスクリプト(プログラム)等を整備することで、  
 綺麗に、そして容易にレビューができる環境を整えることができています。
 
-近頃ではAIがGUIも操作できるようになっているので、
-人間は設計とレベルデザイン、UXを考え、
-AIは実装とテスト、デバッグに集中するといった感じの、
-AI2IA(Actual Intelligence + Artificial Inteligence + Intelligence Amplification / Augmentationといった感じの造語)
+近頃ではAIがGUIも操作できるようになっているので、  
+人間は設計とレベルデザイン、UXを考え、  
+AIは実装とテスト、デバッグに集中するといった感じの、  
+AI2IA(Actual Intelligence + Artificial Inteligence + Intelligence Amplification / Augmentationといった感じの造語)  
 を元に今後もエンジニアリングをやっていこうと考えています。
