@@ -26,6 +26,7 @@ Lua系は大好きです。
 
 <details>
 <summary>開発の軌跡（2023 - 2026）</summary>
+  
 ## 2023
 _Personal Computer_ を購入！  
 Pythonの練習に明け暮れていました。  
